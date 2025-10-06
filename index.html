@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Псилоцибиновые грибы с доставкой по России | Купить психоделики легально</title>
+    <meta name="description" content="Купить псилоцибиновые грибы с доставкой по России. Органические грибы для микродозинга и макродозинга. Анонимная доставка, 100% конфиденциальность.">
+    <style>
+        /* Основные стили */
+        :root {
+            --primary: #4a7c59;
+            --secondary: #8fbc8f;
+            --accent: #d4e6b5;
+            --dark: #2c3e50;
+            --light: #f9f9f9;
+            --text: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Шапка */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        /* Герой секция */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+        
+        /* Секции */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--dark);
+            font-size: 2.2rem;
+        }
+        
+        /* О нас */
+        .about {
+            background-color: white;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Сорта грибов */
+        .strains {
+            background-color: var(--light);
+        }
+        
+        .strains-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .strain-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .strain-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .strain-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .strain-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .strain-card:hover .strain-image img {
+            transform: scale(1.1);
+        }
+        
+        .strain-info {
+            padding: 20px;
+        }
+        
+        .strain-name {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        /* Преимущества */
+        .benefits {
+            background-color: white;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-item {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--light);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            background-color: var(--accent);
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* Польза псилоцибина */
+        .benefits-psychedelic {
+            background-color: var(--light);
+        }
+        
+        .benefits-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .benefit-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .benefit-icon-small {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--primary);
+            min-width: 30px;
+        }
+        
+        /* SEO текст */
+        .seo-text {
+            background-color: white;
+            padding: 60px 0;
+        }
+        
+        .seo-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .seo-content h2 {
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .seo-content p {
+            margin-bottom: 15px;
+        }
+        
+        /* FAQ */
+        .faq {
+            background-color: var(--light);
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 500;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        /* Контакты */
+        .contact {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+        }
+        
+        .contact h2 {
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .telegram-channel {
+            margin-top: 30px;
+        }
+        
+        /* Подвал */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .copyright {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Magic Forest</div>
+                <nav>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#strains">Сорта</a></li>
+                        <li><a href="#benefits">Преимущества</a></li>
+                        <li><a href="#psychedelic-benefits">Польза</a></li>
+                        <li><a href="#faq">Вопросы</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <h1>Купить псилоцибиновые грибы с доставкой по России</h1>
+            <p>Органические псилоцибиновые грибы для микродозинга и макродозинга. Анонимная доставка, 100% конфиденциальность и гарантия качества.</p>
+            <div class="cta-buttons">
+                <a href="https://t.me/magic_shef" class="btn">Заказать сейчас</a>
+                <a href="#strains" class="btn btn-secondary">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">О нашем магазине</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Мы предлагаем высококачественные органические псилоцибиновые грибы для различных целей: от микродозинга для улучшения когнитивных функций до макродозинга для глубокого психоделического опыта.</p>
+                    <p>Наша продукция проходит строгий контроль качества, упаковывается с соблюдением всех мер безопасности и доставляется анонимно по всей России.</p>
+                    <p>Мы гарантируем 100% конфиденциальность и предоставляем консультации по правильному использованию псилоцибина.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="https://t.me/magic_shef" class="btn">Получить консультацию</a>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Псилоцибиновые грибы">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сорта грибов -->
+    <section id="strains" class="strains">
+        <div class="container">
+            <h2 class="section-title">Популярные сорта псилоцибиновых грибов</h2>
+            <div class="strains-grid">
+                <!-- Golden Teacher -->
+                <div class="strain-card">
+                    <div class="strain-image">
+                        <!-- ВСТАВЬТЕ СВОЕ ИЗОБРАЖЕНИЕ ЗДЕСЬ -->
+                        <img src="https://via.placeholder.com/300x200/4a7c59/ffffff?text=Golden+Teacher" alt="Golden Teacher">
+                    </div>
+                    <div class="strain-info">
+                        <h3 class="strain-name">Golden Teacher</h3>
+                        <p>Идеален для духовного опыта с мягким визуальным воздействием. Способствует глубокой рефлексии и самопознанию.</p>
+                    </div>
+                </div>
+                
+                <!-- Penis Envy -->
+                <div class="strain-card">
+                    <div class="strain-image">
+                        <!-- ВСТАВЬТЕ СВОЕ ИЗОБРАЖЕНИЕ ЗДЕСЬ -->
+                        <img src="https://via.placeholder.com/300x200/8fbc8f/ffffff?text=Penis+Envy" alt="Penis Envy">
+                    </div>
+                    <div class="strain-info">
+                        <h3 class="strain-name">Penis Envy</h3>
+                        <p>Один из самых сильных сортов с глубокими психоделическими эффектами. Рекомендуется опытным пользователям.</p>
+                    </div>
+                </div>
+                
+                <!-- Mazatapec -->
+                <div class="strain-card">
+                    <div class="strain-image">
+                        <!-- ВСТАВЬТЕ СВОЕ ИЗОБРАЖЕНИЕ ЗДЕСЬ -->
+                        <img src="https://via.placeholder.com/300x200/d4e6b5/333333?text=Mazatapec" alt="Mazatapec">
+                    </div>
+                    <div class="strain-info">
+                        <h3 class="strain-name">Mazatapec</h3>
+                        <p>Подходит для новичков, обеспечивает гармоничные ощущения и мягкое вхождение в психоделическое состояние.</p>
+                    </div>
+                </div>
+                
+                <!-- B+ -->
+                <div class="strain-card">
+                    <div class="strain-image">
+                        <!-- ВСТАВЬТЕ СВОЕ ИЗОБРАЖЕНИЕ ЗДЕСЬ -->
+                        <img src="https://via.placeholder.com/300x200/2c3e50/ffffff?text=B%2B" alt="B+">
+                    </div>
+                    <div class="strain-info">
+                        <h3 class="strain-name">B+</h3>
+                        <p>Известен яркими визуальными эффектами и лёгким входом. Популярен среди ценителей психоделического опыта.</p>
+                    </div>
+                </div>
+                
+                <!-- Albino A+ -->
+                <div class="strain-card">
+                    <div class="strain-image">
+                        <!-- ВСТАВЬТЕ СВОЕ ИЗОБРАЖЕНИЕ ЗДЕСЬ -->
+                        <img src="https://via.placeholder.com/300x200/4a7c59/ffffff?text=Albino+A%2B" alt="Albino A+">
+                    </div>
+                    <div class="strain-info">
+                        <h3 class="strain-name">Albino A+</h3>
+                        <p>Сочетает эстетическую привлекательность с мощным воздействием. Обеспечивает интенсивный психоделический опыт.</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://t.me/magic_shef" class="btn">Заказать любой сорт</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Органический продукт</h3>
+                    <p>Мы выращиваем грибы в экологически чистых условиях без использования химикатов.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📦</div>
+                    <h3>Безопасная упаковка</h3>
+                    <p>Герметичная вакуумная упаковка сохраняет свежесть и обеспечивает полную анонимность.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🚚</div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставляем по всей России в кратчайшие сроки с полной конфиденциальностью.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✅</div>
+                    <h3>Гарантия качества</h3>
+                    <p>Все продукты проходят строгий контроль перед отправкой покупателю.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💬</div>
+                    <h3>Консультации</h3>
+                    <p>Помогаем с подбором дозировки и отвечаем на все вопросы по микродозингу.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Польза псилоцибина -->
+    <section id="psychedelic-benefits" class="benefits-psychedelic">
+        <div class="container">
+            <h2 class="section-title">Как псилоцибин может помочь</h2>
+            <div class="benefits-list">
+                <div class="benefit-point">
+                    <div class="benefit-icon-small">😊</div>
+                    <div>
+                        <h3>Улучшение настроения, борьба с депрессией</h3>
+                        <p>Псилоцибин способствует выработке серотонина и может помочь в лечении депрессивных состояний.</p>
+                    </div>
+                </div>
+                <div class="benefit-point">
+                    <div class="benefit-icon-small">🧘</div>
+                    <div>
+                        <h3>Снижение тревожности</h3>
+                        <p>Исследования показывают, что псилоцибин может уменьшать симптомы тревожных расстройств.</p>
+                    </div>
+                </div>
+                <div class="benefit-point">
+                    <div class="benefit-icon-small">🕊️</div>
+                    <div>
+                        <h3>Помощь при ПТСР</h3>
+                        <p>Психоделический опыт может помочь переработать травматические воспоминания.</p>
+                    </div>
+                </div>
+                <div class="benefit-point">
+                    <div class="bene
